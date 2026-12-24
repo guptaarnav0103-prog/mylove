@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Anton&family=Fredoka:wght@400;500;600;700&family=Patrick+Hand&family=Pinyon+Script&family=Sacramento&family=Yellowtail&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=8">
 </head>
 <body>
 
@@ -53,6 +53,17 @@
       <circle cx="60" cy="90" r="54" fill="url(#gDark)"/><ellipse cx="40" cy="66" rx="12" ry="8" fill="#fff" opacity=".45" transform="rotate(-35 40 66)"/>
     </symbol>
     <symbol id="heart" viewBox="0 0 100 90"><path d="M50 88C-20 40 8-8 50 20c42-28 70 20 0 68Z" fill="url(#gRed)"/><path d="M20 28c4-12 14-14 20-10" stroke="#fff" stroke-width="6" stroke-linecap="round" opacity=".6" fill="none"/></symbol>
+    <symbol id="bruno" viewBox="0 -40 300 370">
+      <ellipse cx="150" cy="262" rx="98" ry="64" fill="#a56a3f"/><path d="M196 206c46 14 62 50 46 82-14 26-50 38-92 38 50-30 66-70 46-120Z" fill="#80492a"/>
+      <circle cx="72" cy="52" r="24" fill="#80492a"/><circle cx="228" cy="52" r="24" fill="#80492a"/><circle cx="74" cy="55" r="12" fill="#5f331b"/><circle cx="226" cy="55" r="12" fill="#5f331b"/>
+      <path d="M150 26c74 0 108 40 108 98 0 62-44 98-108 98S42 186 42 124c0-58 34-98 108-98Z" fill="#bb7d4e"/><path d="M200 36c40 14 58 46 58 88 0 62-44 98-108 98 60-26 84-96 50-186Z" fill="#a56a3f"/>
+      <rect x="92" y="98" width="116" height="98" rx="46" fill="#7d4728"/><path d="M116 132q10-10 20 0M164 132q10-10 20 0M150 142v26M138 176q12-10 24 0" stroke="#432210" stroke-width="6" fill="none" stroke-linecap="round"/>
+      <path d="M62 106q12 10 24 0M214 106q12 10 24 0" stroke="#432210" stroke-width="7" fill="none" stroke-linecap="round"/><circle cx="66" cy="136" r="12" fill="#ee9378" opacity=".6"/><circle cx="234" cy="136" r="12" fill="#ee9378" opacity=".6"/>
+      <use href="#heart" x="88" y="204" width="124" height="112"/><ellipse cx="84" cy="258" rx="28" ry="24" fill="#bb7d4e"/><ellipse cx="216" cy="258" rx="28" ry="24" fill="#a56a3f"/>
+      <use href="#snowhat" x="66" y="-26" width="170" height="110"/>
+    </symbol>
+    <symbol id="choc0" viewBox="0 0 120 80"><path d="M34 40 6 16l4 24-4 24ZM86 40l28-24-4 24 4 24Z" fill="#a8741c"/><rect x="26" y="14" width="68" height="52" rx="22" fill="#e8b84c"/><path d="M48 14c-8 18-8 34 0 52M64 14c-8 18-8 34 0 52M80 15c-8 18-8 32 0 50" stroke="#a8741c" stroke-width="5" fill="none"/><ellipse cx="44" cy="26" rx="10" ry="5" fill="#fff" opacity=".6"/></symbol>
+    <symbol id="choc1" viewBox="0 0 120 80"><path d="M34 40 6 16l4 24-4 24ZM86 40l28-24-4 24 4 24Z" fill="#4f2611"/><rect x="26" y="14" width="68" height="52" rx="22" fill="#8a4a26"/><path d="M48 14c-8 18-8 34 0 52M64 14c-8 18-8 34 0 52M80 15c-8 18-8 32 0 50" stroke="#4f2611" stroke-width="5" fill="none"/><ellipse cx="44" cy="26" rx="10" ry="5" fill="#fff" opacity=".6"/></symbol>
     <symbol id="xtree" viewBox="0 0 260 380">
       <rect x="112" y="320" width="36" height="56" fill="#6b3517"/>
       <path d="M130 20 200 130H60ZM130 90 226 225H34ZM130 175 250 332H10Z" fill="#2f6b3c"/>
@@ -97,6 +108,7 @@
     <ellipse cx="62" cy="330" rx="26" ry="18" fill="#fff8ec"/><ellipse cx="96" cy="388" rx="28" ry="14" fill="#fff8ec"/><ellipse cx="158" cy="388" rx="28" ry="14" fill="#fff8ec"/>
     <use href="#snowhat" x="34" y="-14" width="186" height="124"/>
   </svg>
+  <p class="hint a fade" style="--d:2.6s">Psst! Poke, drag and swing everything</p>
 </section>
 
 <!-- 2. Photo tree -->
@@ -107,7 +119,7 @@
     <svg class="a drop" style="--d:.35s;left:115px;top:30px;width:130px;height:163px"><use href="#bauble2"/></svg>
     <svg class="a drop" style="--d:.5s;left:225px;top:-26px;width:120px;height:150px"><use href="#bauble"/></svg>
   </div>
-  <div class="torn a left" style="--d:.7s">December</div>
+  <div class="torn a left" style="--d:.7s;line-height:.95;text-align:center">Merry<br>Christmas</div>
   <div class="garland g-right" data-n="13" aria-hidden="true"></div>
   <div class="tree" id="tree"></div>
   <div class="merry a pop" style="--d:1.9s"><h2>Merry Christmas</h2><p><span data-word="her"></span>, my love</p></div>
@@ -129,7 +141,7 @@
     <g color="#2f6b3c"><use href="#bow" x="80" y="4" width="100" height="70"/></g><g color="#f3cf78"><use href="#bow" x="132" y="104" width="106" height="74"/></g><g color="#cf3219"><use href="#bow" x="236" y="58" width="112" height="78"/></g>
   </svg>
   <button class="btn next a pop" style="--d:2.4s" data-go="3">Next</button>
-  <p class="hint a fade" style="--d:3s">Tap a photo to read it</p>
+  <p class="hint a fade" style="--d:3s">Tap a photo to read it, or drag it around</p>
 </section>
 
 <!-- 3. Envelope -->
@@ -210,6 +222,11 @@
         <path d="M20 130c60 40 100 120 116 196h-10ZM322 134C260 170 220 240 204 326h10Z" fill="#f1d9b2"/><path d="M20 130c70 90 120 120 150 196h-36ZM322 134c-70 90-120 116-150 192h40Z" fill="#ead0a4"/>
         <g color="#b5392a"><use href="#bow" x="106" y="284" width="130" height="117"/></g>
       </svg><span>Flowers</span></button>
+    <button class="gift a pop" style="--d:1.4s" data-go="9" aria-label="Play with Bruno">
+      <svg viewBox="-20 -50 340 420" aria-hidden="true"><use href="#bruno" y="-40" width="300" height="370"/></svg><span>Play with Bruno</span></button>
+    <button class="gift a pop" style="--d:1.7s" data-go="10" aria-label="Follow the chocolate trail">
+      <svg viewBox="0 0 340 420" aria-hidden="true"><path d="M60 170q110-60 220 0l24 180q-134 60-268 0Z" fill="#fff3df"/><path d="M230 152q30 6 50 18l24 180q-34 16-70 24 20-120-4-222Z" fill="#e0c9a6"/><path d="M60 170q110-60 220 0l4 30q-114-56-228 0Z" fill="#d8401f"/>
+      <g transform="translate(26 30) rotate(-14 90 60)"><use href="#choc0" width="180" height="120"/></g><g transform="translate(150 60) rotate(18 80 50)"><use href="#choc1" width="160" height="107"/></g><g transform="translate(90 210)"><use href="#heart" width="160" height="144"/></g></svg><span>Choco trail</span></button>
   </div>
 </section>
 
@@ -254,13 +271,49 @@
   <p class="end a up" style="--d:1.6s">for my <span data-word="her"></span>,<br>love, <span data-word="me"></span></p>
   <button class="btn next a pop" style="--d:2.1s" data-go="1">Restart</button>
 </section>
+
+<!-- 9. Bruno's game -->
+<section class="scene night" id="s9" aria-label="Bruno's game">
+  <h2 class="gtitle a fade">Help Bruno catch my love</h2>
+  <div class="meter a pop" style="--d:.3s"><i id="fill"></i><b id="score">0 / 25</b></div>
+  <p class="ghelp a fade" style="--d:.8s" id="ghelp">Slide your finger to move Bruno.<br>Hearts are 1, photos of us are 3!</p>
+  <svg id="player" viewBox="0 -40 300 370" aria-hidden="true"><use href="#bruno" y="-40" width="300" height="370"/></svg>
+  <div class="coupon" id="coupon" hidden>
+    <svg class="cb" aria-hidden="true"><use href="#bruno"/></svg>
+    <h3>You caught it all!</h3><p>This coupon gives <span data-word="her"></span></p><strong>1 unlimited hug</strong><p>from <span data-word="me"></span>. Never expires.</p>
+    <button class="btn" id="again">Play again</button>
+  </div>
+  <button class="btn gback a pop" style="--d:.6s" data-go="6">Gifts</button>
+</section>
+
+<!-- 10. The chocolate trail -->
+<section class="scene room" id="s10" aria-label="The chocolate trail">
+  <div class="floor" aria-hidden="true"></div><div class="rug" aria-hidden="true"></div>
+  <svg class="window" viewBox="0 0 260 240" aria-hidden="true"><rect x="8" y="8" width="244" height="224" rx="10" fill="#1d2b57" stroke="#fff3df" stroke-width="14"/><circle cx="186" cy="70" r="28" fill="#ffe9a8"/><circle cx="174" cy="64" r="26" fill="#1d2b57"/><g fill="#fff"><circle cx="60" cy="60" r="4"/><circle cx="100" cy="100" r="3"/><circle cx="70" cy="170" r="4"/><circle cx="200" cy="150" r="3"/><circle cx="160" cy="190" r="4"/></g><path d="M130 8v224M8 122h244" stroke="#fff3df" stroke-width="10"/></svg>
+  <svg class="bed" viewBox="0 0 520 340" aria-hidden="true"><path d="M20 40q0-26 26-26h24q26 0 26 26v280H20Z" fill="#7d4524"/><path d="M76 16q20 4 20 24v280H76Z" fill="#5c2f16"/><rect x="470" y="150" width="36" height="170" rx="12" fill="#7d4524"/><rect x="80" y="236" width="400" height="56" fill="#5c2f16"/><rect x="90" y="166" width="392" height="80" rx="24" fill="#fff8ec"/><path d="M230 160h226q30 0 30 30v76H230Z" fill="#d8401f"/><path d="M430 160h26q30 0 30 30v76h-44q10-60-12-106Z" fill="#a32a17"/><path d="M230 160h48v106h-48Z" fill="#fff3df"/><g fill="#fff3df"><circle cx="320" cy="190" r="7"/><circle cx="370" cy="226" r="7"/><circle cx="410" cy="186" r="7"/><circle cx="320" cy="240" r="7"/></g></svg>
+  <button class="spot" id="pillow" aria-label="Pillow"><svg viewBox="0 0 180 110" aria-hidden="true"><path d="M20 20q70-22 140 0 12 34 0 70-70 18-140 0-12-34 0-70Z" fill="#fffdf7" stroke="#e3cba8" stroke-width="5"/><use href="#heart" x="66" y="32" width="48" height="43"/></svg></button>
+  <button class="spot" id="books" aria-label="Bookshelf"><svg viewBox="0 0 240 340" aria-hidden="true"><rect x="6" y="6" width="228" height="328" rx="8" fill="#7d4524"/><path d="M22 22h196v88H22ZM22 124h196v88H22ZM22 226h196v88H22Z" fill="#4f2611"/><g><path d="M30 40h24v70H30Z" fill="#cf3219"/><path d="M56 32h20v78H56Z" fill="#f3cf78"/><path d="M78 46h28v64H78Z" fill="#fff3df"/><path d="M110 36h22v74h-22Z" fill="#2f6b3c"/><path d="m138 110 22-70 20 6-20 64Z" fill="#e88b6d"/><path d="M40 142h26v70H40Z" fill="#2f6b3c"/><path d="M68 134h20v78H68Z" fill="#fff3df"/><path d="M152 140h24v72h-24Z" fill="#f3cf78"/><path d="M178 134h26v78h-26Z" fill="#cf3219"/><path d="M34 292h90v22H34ZM42 270h80v22H42Z" fill="#e88b6d"/><path d="M150 240h22v74h-22Z" fill="#fff3df"/><path d="M174 250h28v64h-28Z" fill="#2f6b3c"/></g><g class="pull"><path d="M100 138h40v74h-40Z" fill="#d8321d"/><use href="#heart" x="106" y="160" width="28" height="25"/><path d="M104 146h32v6h-32Z" fill="#f3cf78"/></g></svg></button>
+  <button class="spot" id="plant" aria-label="Plant"><svg viewBox="0 0 220 300" aria-hidden="true"><g fill="#2f6b3c"><path d="M110 210C40 190 0 130 14 70c60 10 96 70 96 140Z"/><path d="M110 210c70-20 110-80 96-140-60 10-96 70-96 140Z" fill="#245430"/><path d="M110 210C70 150 70 60 110 8c40 52 40 142 0 202Z" fill="#418a50"/></g><path d="M44 200h132l-16 92H60Z" fill="#e88b4a"/><path d="M144 200h32l-16 92h-28Z" fill="#b8622a"/><rect x="36" y="190" width="148" height="26" rx="8" fill="#f0a060"/></svg></button>
+  <button class="spot" id="slippers" aria-label="Slippers"><svg viewBox="0 0 240 130" aria-hidden="true"><g id="slip"><ellipse cx="62" cy="80" rx="50" ry="38" fill="#c96f7c"/><ellipse cx="62" cy="68" rx="48" ry="36" fill="#f3a3ae"/><path d="M16 72q46 34 92 0-4-44-46-44T16 72Z" fill="#ffd3d9"/><circle cx="62" cy="44" r="14" fill="#fff"/></g><use href="#slip" x="114" y="6"/></svg></button>
+  <button class="spot" id="gift" aria-label="Christmas tree"><svg viewBox="0 0 300 420" aria-hidden="true"><use href="#xtree" x="30" width="240" height="351"/><rect x="60" y="310" width="120" height="100" rx="6" fill="#d8401f"/><path d="M150 310h30v100h-30Z" fill="#a32a17"/><path d="M108 310h24v100h-24Z" fill="#f3cf78"/><g color="#f3cf78"><use href="#bow" x="70" y="258" width="100" height="70"/></g></svg></button>
+  <p id="clue" aria-live="polite"></p>
+  <div class="bagbox"><svg viewBox="0 0 120 80" aria-hidden="true"><use href="#choc0"/></svg><b id="bag"></b></div>
+  <div class="coupon treasure" id="treasure" hidden>
+    <button class="pol" data-photo="3" style="--r:-4deg"></button>
+    <h3>Just like your childhood</h3><p>So what if you're old now?</p><strong>You're still my baby</strong><p>and I will always make the chocolate trail for you.</p><p class="sig">Love, <span data-word="me"></span></p>
+    <button class="btn" id="retrail">Hide them again</button>
+  </div>
+  <button class="btn gback" data-go="6">Gifts</button>
+</section>
 </main>
 
-<div id="snow" aria-hidden="true"></div>
+<canvas id="snow" aria-hidden="true"></canvas>
 
 <dialog id="big" aria-label="Photo"><figure><img alt=""><figcaption></figcaption></figure><button class="btn" id="shut">Close</button></dialog>
 
-<script src="words.js"></script>
-<script src="script.js?v=3"></script>
+<script src="words.js?v=8"></script>
+<script src="script.js?v=8"></script>
+<script src="play.js?v=8"></script>
+<script src="trail.js?v=8"></script>
 </body>
 </html>

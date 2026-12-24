@@ -70,15 +70,18 @@ h1,h2,p{margin:0}
 .plaid{left:0;top:0;width:430px;height:360px;clip-path:polygon(0 0,100% 0,88% 14%,80% 30%,66% 40%,55% 58%,38% 66%,24% 86%,0 100%);background:repeating-linear-gradient(0deg,#b8321c99 0 22px,transparent 22px 60px),repeating-linear-gradient(90deg,#b8321c99 0 22px,transparent 22px 60px),#f7dfc2}
 .baubles{left:20px;top:0}.baubles svg{position:absolute}
 .torn{left:70px;top:250px;background:#fff3df;padding:12px 44px 16px;font:52px Sacramento,cursive;rotate:-5deg;clip-path:polygon(0 12%,8% 0,30% 8%,52% 0,74% 9%,100% 2%,96% 40%,100% 86%,78% 100%,54% 92%,30% 100%,4% 92%)}
-.tree{left:50%;top:44px;width:640px;margin-left:-320px}
+.tree{left:50%;top:26px;width:640px;margin-left:-320px}
 .row{display:flex;justify-content:center;gap:26px;margin-bottom:14px;position:relative}
 .row::before{content:"";position:absolute;top:-6px;left:50%;width:var(--w);height:26px;margin-left:calc(var(--w)/-2);border-bottom:3px solid #f0b48a;border-radius:50%}
 .row .pol{position:relative;width:168px}
-.merry{left:0;right:0;bottom:36px;text-align:center}
+.merry{left:0;right:0;bottom:70px;pointer-events:none;text-align:center}
 .merry h2{font:400 92px/1 Anton,Impact,sans-serif;text-transform:uppercase;color:#f0582a;text-shadow:0 5px 0 #4d0d06}
 .merry p{font:62px/1 Sacramento,cursive;color:#ffeedd;margin-top:4px}
 .teddy{left:40px;bottom:-6px;height:350px}.presents{right:30px;bottom:130px;height:240px}
-.hint{right:40px;bottom:14px;font-size:20px;color:#ffe3cc;display:none}
+.hint{left:0;right:0;bottom:30px;margin:auto;width:fit-content;background:#5c1512;border-radius:30px;padding:8px 28px;text-align:center;font-size:27px;color:#ffe9d6;pointer-events:none}
+#s2 .hint{bottom:22px}
+.tall #s1 .hint{left:50px;right:auto;width:470px;bottom:80px;padding:16px 24px;font-size:38px;line-height:1.25}
+.tall #s2 .hint{left:270px;right:330px;bottom:70px;padding:14px 18px;font-size:32px;line-height:1.25}
 .tall .tree{top:270px;width:840px;margin-left:-420px}.tall .row{gap:26px}.tall .row .pol{width:200px}
 .tall .merry{bottom:290px}.tall .merry h2{font-size:112px}.tall .merry p{font-size:84px}
 .tall .teddy{height:290px}.tall .presents{height:180px;bottom:140px}
@@ -129,11 +132,11 @@ h1,h2,p{margin:0}
 
 /* 6 */
 .click{left:0;right:0;top:70px;text-align:center;font:400 118px/1.1 Sacramento,cursive;color:#fffaf0;text-shadow:0 3px 0 #4d0d06,0 0 18px #4d0d06,0 0 40px #4d0d06}
-.gifts{left:0;right:0;bottom:60px;display:flex;justify-content:center;gap:200px}
-.gift{width:360px}.gift svg{width:100%;height:auto;display:block;filter:drop-shadow(0 14px 10px #3a0a0666);animation:bob 2.6s ease-in-out infinite alternate}.gift:last-child svg{animation-delay:-1.3s}
+.gifts{left:0;right:0;bottom:60px;display:flex;justify-content:center;gap:56px}
+.gift{width:285px}.gift svg{width:100%;height:auto;display:block;filter:drop-shadow(0 14px 10px #3a0a0666);animation:bob 2.6s ease-in-out infinite alternate}.gift:nth-child(2) svg{animation-delay:-1.3s}
 @keyframes bob{to{transform:translateY(-16px) rotate(2deg)}}
-.gift span{display:inline-block;background:#fff3df;font-weight:600;font-size:34px;padding:8px 32px;border-radius:40px;margin-top:14px;transition:scale .2s}.gift:hover span{scale:1.1}
-.tall .click{top:270px;font-size:124px}.tall .gifts{gap:50px;bottom:260px}
+.gift span{display:inline-block;white-space:nowrap;background:#fff3df;font-weight:600;font-size:34px;padding:8px 32px;border-radius:40px;margin-top:14px;transition:scale .2s}.gift:hover span{scale:1.1}
+.tall .click{top:170px;font-size:116px}.tall .gifts{flex-wrap:wrap;gap:36px 70px;bottom:150px}.tall .gift{width:275px}.gift span{font-size:30px;padding:8px 20px}
 
 /* 7 */
 .letter{background:#f6bda3}
@@ -166,10 +169,54 @@ h1,h2,p{margin:0}
 .tall .flag.cream{top:200px;font-size:62px;padding:26px 44px}.tall .end{right:70px;bottom:auto;top:480px;font-size:92px}
 .tall .bunny{height:620px;margin-left:-200px;bottom:90px}.tall .xt{right:10px;bottom:170px;width:190px;height:278px}
 
-/* snow */
-#snow{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:9}
-#snow i{position:absolute;top:-12px;border-radius:50%;background:#fff;animation:fall linear infinite}
-@keyframes fall{to{transform:translate(var(--dx),105vh)}}
+/* play */
+#snow{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:9}
+#stage{touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+.pol,.swing,.toy{cursor:grab;touch-action:none}.held{cursor:grabbing}
+.pol.held{scale:1.12;rotate:0deg}
+svg.toy{pointer-events:none;overflow:visible}svg.toy *{pointer-events:visiblePainted}
+#say{position:absolute;z-index:20;translate:-50% -100%;background:#fffaf2;color:#5c1512;font-weight:600;font-size:36px;padding:14px 30px;border-radius:34px;box-shadow:0 8px 0 #0003;white-space:nowrap;pointer-events:none;opacity:0;transform:scale(.4);transition:opacity .2s,transform .3s cubic-bezier(.3,1.6,.5,1)}
+#say.show{opacity:1;transform:none}
+
+#hand{position:absolute;z-index:19;width:96px;opacity:0;pointer-events:none;filter:drop-shadow(0 6px 4px #0005)}#hand svg{display:block;width:100%}
+
+/* 9 */
+.night{background:radial-gradient(circle,#ffe9cf 2px,transparent 3px) 0 0/140px 160px,radial-gradient(circle,#ffd9b0aa 3px,transparent 4px) 70px 60px/230px 210px,linear-gradient(#3f0d0a,#a32a17)}
+.gtitle{left:0;right:0;top:40px;text-align:center;font:400 84px/1.05 Sacramento,cursive;color:#fffaf0;pointer-events:none}
+.meter{left:50%;top:150px;width:520px;height:56px;margin-left:-260px;border-radius:30px;background:#2b0705;border:5px solid #fff3df;overflow:hidden}
+.meter i{position:absolute;inset:0 auto 0 0;width:0;background:linear-gradient(90deg,#e0491f,#ff8a66);transition:width .3s}.meter b{position:absolute;inset:0;display:grid;place-items:center;color:#fffaf0;font-size:28px;font-weight:600}
+.ghelp{left:0;right:0;top:300px;text-align:center;color:#ffe3cc;font-size:36px;line-height:1.35;pointer-events:none}
+#player{left:0;bottom:24px;width:230px;height:253px;overflow:visible;pointer-events:none;transform-origin:50% 100%}
+.fall{left:0;top:0;width:100px;height:100px;pointer-events:none}.fall svg{width:84px;height:76px;margin:12px 8px}
+.pic img{display:block;width:100%;height:100%;border-radius:50%;border:6px solid #f3cf78;object-fit:cover}
+.coupon{left:50%;top:50%;width:720px;margin:-250px 0 0 -360px;background:#fff3df;border:6px dashed #c0341a;outline:18px solid #fff3df;border-radius:12px;text-align:center;padding:96px 30px 40px;animation:pop .7s;z-index:4;font-size:36px}
+.coupon[hidden]{display:none}.coupon h3{margin:0 0 10px;font:400 50px "Abril Fatface",serif;color:#c0341a}.coupon strong{display:block;font:400 104px/1.15 Sacramento,cursive;color:#5c1512}.coupon .btn{margin-top:26px}
+.cb{position:absolute;left:50%;top:-130px;width:190px;height:209px;margin-left:-95px;overflow:visible}
+.gback{left:36px;top:36px;font-size:28px;z-index:5}
+.tall .gtitle{top:150px}.tall .meter{top:262px}.tall .ghelp{top:420px;font-size:40px}
+
+/* 10 */
+.room{background:repeating-linear-gradient(90deg,#f3c9ae 0 50px,#f8d8c2 50px 100px)}
+.floor{left:0;right:0;bottom:0;height:54%;background:repeating-linear-gradient(90deg,#0000 0 196px,#7d45242e 196px 200px),linear-gradient(#c98a58,#a9683c);border-top:16px solid #fff3df}
+.rug{left:50%;bottom:4%;width:760px;height:260px;margin-left:-330px;border-radius:50%;background:radial-gradient(closest-side,#f8d8c2 58%,#b8442f 59% 74%,#fff3df 75% 84%,#b8442f 85%)}
+.window{left:41%;top:150px;width:200px}
+.bed{left:40px;top:300px;width:560px}
+.spot{transition:scale .2s}.spot svg{display:block;width:100%;overflow:visible;transform-origin:50% 100%}
+.spot.glow svg{animation:nudge 1.5s ease-in-out infinite;filter:drop-shadow(0 0 16px #fffbe0)}
+@keyframes nudge{0%,60%,100%{transform:none}70%{transform:rotate(-4deg)}80%{transform:rotate(4deg)}90%{transform:rotate(-2deg)}}
+#pillow{left:140px;top:410px;width:190px}#pillow svg{transition:transform .5s}#pillow.found svg{transform:translate(-20px,-60px) rotate(-24deg)}
+#slippers{left:400px;top:745px;width:180px}#plant{left:760px;top:560px;width:180px}#books{left:1020px;top:260px;width:250px}#gift{right:30px;top:440px;width:300px}
+.pull{transition:transform .5s}.found .pull{transform:translate(6px,-26px) rotate(8deg)}
+#clue{left:50%;top:34px;translate:-50% 0;width:max-content;max-width:880px;background:#fff8ec;border-radius:22px;padding:18px 40px;font:40px/1.2 "Patrick Hand",cursive;color:#5c1512;text-align:center;box-shadow:0 7px 0 #0002;z-index:5;pointer-events:none}#clue.new{animation:pop .5s}
+.bagbox{right:36px;top:36px;display:flex;align-items:center;gap:12px;background:#5c1512;color:#fff3df;font-size:32px;border-radius:40px;padding:10px 26px;z-index:5}.bagbox svg{width:66px;height:44px}
+.sweet{width:92px;height:62px;margin:-31px 0 0 -46px;rotate:var(--r);animation:pop .5s var(--d) backwards;pointer-events:none;z-index:3;filter:drop-shadow(0 6px 3px #0004)}.sweet svg{display:block;width:100%}
+.peek{width:190px;height:190px;margin:-95px 0 0 -95px;z-index:6;pointer-events:none;animation:peek 3.2s both}.peek img{width:100%;height:100%;border-radius:50%;border:9px solid #fff8ec;box-shadow:0 10px 20px #0005}
+@keyframes peek{0%{opacity:0;transform:scale(.2)}18%{opacity:1;transform:translateY(-120px) scale(1.1)}25%,80%{opacity:1;transform:translateY(-110px)}100%{opacity:0;transform:translateY(-170px) scale(.8)}}
+.treasure{margin-top:-260px;padding-top:120px;z-index:8}.treasure>.pol{position:absolute;left:50%;top:-140px;width:210px;margin-left:-105px}.treasure strong{font-size:92px}
+.treasure .sig{margin-top:14px;font-weight:600}
+.tall .window{left:62%;top:330px}.tall .floor{height:60%}.tall .rug{bottom:20%;margin-left:-380px}
+.tall #clue{top:140px;width:800px;max-width:none}.tall .bed{left:20px;top:440px;width:520px}.tall #pillow{left:112px;top:540px;width:180px}
+.tall #slippers{left:640px;top:800px;width:190px}.tall #plant{left:60px;top:900px;width:180px}.tall #books{left:610px;top:1010px;width:220px}.tall #gift{right:auto;left:90px;top:1190px;width:220px}
 
 /* tapped photo */
 dialog{border:0;padding:0;background:none;max-width:none;max-height:none;text-align:center;overflow:visible}
@@ -180,4 +227,4 @@ dialog img{display:block;max-width:min(88vw,900px);max-height:62vh;max-height:62
 figcaption{font:clamp(22px,3.4vw,32px)/1.25 "Patrick Hand",cursive;margin-top:14px;color:#5c1512}
 dialog .btn{font-size:18px;padding:12px 30px;box-shadow:0 4px 0 #8d240c}
 
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}#snow{display:none}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}

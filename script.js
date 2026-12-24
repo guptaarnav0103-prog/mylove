@@ -67,13 +67,6 @@ $$(".garland").forEach(g => {
   g.innerHTML = `<svg>${strand(-10, 210, 210, 230, 330, -10, 9)}${strand(-10, 90, 300, 190, 500, -10, 12)}</svg>`;
 });
 
-// Snow
-for (let i = 0; i < 34; i++) {
-  const f = document.createElement("i"), s = 3 + Math.random() * 6, t = 7 + Math.random() * 9;
-  f.style.cssText = `left:${Math.random() * 100}%;width:${s}px;height:${s}px;opacity:${.35 + Math.random() * .5};--dx:${Math.random() * 120 - 60}px;animation-duration:${t}s;animation-delay:-${Math.random() * t}s`;
-  $("#snow").append(f);
-}
-
 // Fit the stage to any screen
 const fit = () => {
   const W = innerWidth, H = innerHeight, tall = W / H < 1;
@@ -92,6 +85,7 @@ const go = (id, x, y) => {
   clearTimeout(timer);
   $$(".scene").forEach(s => s.classList.remove("under", "wipe"));
   now.classList.replace("on", "under");
+  window.tidy?.(next);
   next.style.setProperty("--x", x / stage.dataset.s + "px"); next.style.setProperty("--y", y / stage.dataset.s + "px");
   next.classList.add("on", "wipe"); now = next;
   timer = setTimeout(() => $$(".scene").forEach(s => s.classList.remove("under", "wipe")), 1000);
