@@ -131,8 +131,10 @@ h1,h2,p{margin:0}
 .tall .oops{top:100px;width:100%}.tall .deer{left:50%;margin-left:-245px}.tall .again{margin:40px 0 50px}
 
 /* 6 */
-.click{left:0;right:0;top:70px;text-align:center;font:400 118px/1.1 Sacramento,cursive;color:#fffaf0;text-shadow:0 3px 0 #4d0d06,0 0 18px #4d0d06,0 0 40px #4d0d06}
-.gifts{left:0;right:0;bottom:60px;display:flex;justify-content:center;gap:56px}
+.click{left:0;right:0;top:44px;text-align:center;font:400 118px/1.1 Sacramento,cursive;color:#fffaf0;text-shadow:0 3px 0 #4d0d06,0 0 18px #4d0d06,0 0 40px #4d0d06}
+.restart{left:50%;bottom:32px;translate:-50% 0;font-size:28px;z-index:5}.restart:hover{translate:-50% -3px}.restart:active{translate:-50% 6px}
+.tall .restart{bottom:50px;font-size:32px}
+.gifts{left:0;right:0;bottom:116px;display:flex;justify-content:center;gap:56px}
 .gift{width:285px}.gift svg{width:100%;height:auto;display:block;filter:drop-shadow(0 14px 10px #3a0a0666);animation:bob 2.6s ease-in-out infinite alternate}.gift:nth-child(2) svg{animation-delay:-1.3s}
 @keyframes bob{to{transform:translateY(-16px) rotate(2deg)}}
 .gift span{display:inline-block;white-space:nowrap;background:#fff3df;font-weight:600;font-size:34px;padding:8px 32px;border-radius:40px;margin-top:14px;transition:scale .2s}.gift:hover span{scale:1.1}
